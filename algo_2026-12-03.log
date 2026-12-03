@@ -1,0 +1,22 @@
+2026-12-03 08:33:09,696  INFO  Algo start | PAPER_TRADE=True | square off by 14:13
+2026-12-03 08:33:11,102  INFO  Angel One login OK
+2026-12-03 08:33:16,266  INFO  Scrip master: 2818 equities, 218 option underlyings
+2026-12-03 09:30:21,041  INFO  CE scanner: ['DIVISLAB', 'UNOMINDA']
+2026-12-03 09:30:22,247  INFO  PE scanner: ['ADANIPOWER']
+2026-12-03 09:30:27,131  WARNING  UNOMINDA evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-03 09:30:31,172  WARNING  ADANIPOWER evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-03 09:30:31,173  INFO  RANKING: DIVISLAB-CE(1.2)
+2026-12-03 09:30:31,926  INFO  [PAPER] BUY 100 DIVISLAB29DEC2612500CE LIMIT @ 393.05 trig 0.0
+2026-12-03 09:30:31,926  INFO  [PAPER] SELL 100 DIVISLAB29DEC2612500CE STOPLOSS_LIMIT @ 245.35 trig 252.95
+2026-12-03 09:30:31,926  INFO  TRADE DIVISLAB29DEC2612500CE x100 @ ~389.15 | DIVISLAB spot 12461.0 SL 12382.00 target 12619.00 | premium hard SL 252.95
+2026-12-03 09:51:31,678  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Read timed out. (read timeout=7)
+2026-12-03 10:09:41,532  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Read timed out. (read timeout=7)
+2026-12-03 10:21:42,394  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/order/v1/getLtpData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7bcafd60cf50>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+2026-12-03 11:22:39,094  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/order/v1/getLtpData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7bcafd5f54d0>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+2026-12-03 11:28:27,458  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/order/v1/getLtpData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7bcafd5f4fd0>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+2026-12-03 12:27:42,054  INFO  DIVISLAB: 1R வந்தது, SL entry-க்கு நகர்த்தப்பட்டது (12461.0)
+2026-12-03 13:07:50,327  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/order/v1/getLtpData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7bcafd60eb50>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+2026-12-03 13:14:18,289  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/order/v1/getLtpData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7bcafd60fc50>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+2026-12-03 13:43:22,092  INFO  [PAPER] SELL 100 DIVISLAB29DEC2612500CE LIMIT @ 379.25 trig 0.0
+2026-12-03 13:43:22,092  INFO  EXIT DIVISLAB29DEC2612500CE @ 383.1 (BREAKEVEN)  P&L ≈ ₹-605.0
+2026-12-03 13:43:22,092  INFO  இன்றைய algo முடிந்தது.
