@@ -33,3 +33,7 @@
 2026-12-16 11:00:21,959  INFO  CE scanner: []
 2026-12-16 11:00:23,799  INFO  PE scanner: []
 2026-12-16 11:00:23,799  INFO  11:00:20: பொருந்தும் setup இல்லை
+2026-12-16 20:18:43,704  INFO  Algo start | PAPER_TRADE=True | square off by 15:10
+2026-12-16 20:18:45,040  INFO  Angel One login OK
+2026-12-16 20:18:50,952  INFO  Scrip master: 2835 equities, 218 option underlyings
+2026-12-16 20:18:50,983  INFO  இன்றைய algo முடிந்தது.
