@@ -1,0 +1,35 @@
+2026-12-16 05:15:23,685  INFO  Algo start | PAPER_TRADE=True | square off by 10:55
+2026-12-16 05:15:25,731  INFO  Angel One login OK
+2026-12-16 05:15:32,984  INFO  Scrip master: 2834 equities, 218 option underlyings
+2026-12-16 09:30:21,952  INFO  CE scanner: ['DATAPATTNS']
+2026-12-16 09:30:23,798  INFO  PE scanner: ['APLAPOLLO', 'AXISBANK', 'INFY', 'BANKINDIA', 'CANBK', 'MAHABANK', 'IDFCFIRSTB']
+2026-12-16 09:30:24,761  WARNING  DATAPATTNS evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:30:25,761  WARNING  APLAPOLLO evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:30:26,679  WARNING  AXISBANK evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:30:27,577  WARNING  INFY evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:30:28,492  WARNING  BANKINDIA evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:30:30,749  INFO  skip CANBK PE: SL 1.46% அதிகம்
+2026-12-16 09:30:32,295  WARNING  MAHABANK evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:30:33,197  WARNING  IDFCFIRSTB evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:30:33,198  INFO  09:30:20: பொருந்தும் setup இல்லை
+2026-12-16 09:45:22,682  INFO  CE scanner: ['DATAPATTNS', 'ATHERENERG']
+2026-12-16 09:45:25,071  INFO  PE scanner: []
+2026-12-16 09:45:26,027  WARNING  DATAPATTNS evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:45:28,481  WARNING  ATHERENERG evaluate error: Couldn't parse the JSON response received from the server: b'Access denied because of exceeding access rate'
+2026-12-16 09:45:28,482  INFO  09:45:20: பொருந்தும் setup இல்லை
+2026-12-16 10:00:22,597  INFO  CE scanner: ['DATAPATTNS']
+2026-12-16 10:00:24,982  INFO  PE scanner: []
+2026-12-16 10:00:27,343  INFO  RANKING: DATAPATTNS-CE(7.3)
+2026-12-16 10:00:28,303  INFO  [PAPER] BUY 125 DATAPATTNS29DEC264900CE LIMIT @ 207.05 trig 0.0
+2026-12-16 10:00:28,303  INFO  [PAPER] SELL 125 DATAPATTNS29DEC264900CE STOPLOSS_LIMIT @ 129.25 trig 133.25
+2026-12-16 10:00:28,303  INFO  TRADE DATAPATTNS29DEC264900CE x125 @ ~205.0 | DATAPATTNS spot 4934.4 SL 4896.00 target 5011.20 | premium hard SL 133.25
+2026-12-16 10:39:22,273  INFO  DATAPATTNS: 1R வந்தது, SL entry-க்கு நகர்த்தப்பட்டது (4934.4)
+2026-12-16 10:51:35,046  WARNING  LTP error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/order/v1/getLtpData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7aa1023a7890>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+2026-12-16 10:53:24,851  INFO  [PAPER] SELL 125 DATAPATTNS29DEC264900CE LIMIT @ 203.9 trig 0.0
+2026-12-16 10:53:24,851  INFO  EXIT DATAPATTNS29DEC264900CE @ 205.95 (BREAKEVEN)  P&L ≈ ₹118.75
+2026-12-16 10:53:26,787  INFO  CE scanner: []
+2026-12-16 10:53:29,250  INFO  PE scanner: []
+2026-12-16 10:53:29,251  INFO  10:45:20: பொருந்தும் setup இல்லை
+2026-12-16 11:00:21,959  INFO  CE scanner: []
+2026-12-16 11:00:23,799  INFO  PE scanner: []
+2026-12-16 11:00:23,799  INFO  11:00:20: பொருந்தும் setup இல்லை
